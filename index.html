@@ -8472,7 +8472,7 @@ renderOwnList();renderWifiList();renderComboLists();renderDashboard();renderKpi(
   function mapHTML(lat,lng,cap){
     if(!isPhone())return '';
     return '<div class="ph-map"><iframe title="Bản đồ vị trí nhà anh chị" loading="lazy" '
-      +'src="https://www.google.com/maps?q='+lat+','+lng+'&z=16&output=embed"></iframe>'
+      +'src="https://maps.google.com/maps?q='+lat+','+lng+'&z=16&output=embed"></iframe>'
       +'<button type="button" class="ph-map-tap" aria-label="Bấm vô bản đồ để định vị vị trí nhà anh chị"></button>'
       +'<div class="cap">'+cap+' · Bấm vô bản đồ để định vị lại</div></div>';
   }
@@ -8738,7 +8738,7 @@ renderOwnList();renderWifiList();renderComboLists();renderDashboard();renderKpi(
     internet:{label:'Internet',target:'wifi',ph:'Tìm gói Internet…',search:'wifiSearch',chips:['Tất cả','300Mbps','500Mbps','MyTV']},
     combo:{label:'Combo',target:'combo',ph:'Tìm combo…',search:'comboSearch',chips:['Tất cả','Internet+TV','Camera','Gia đình']},
     dichvu:{label:'Dịch vụ',target:'dich-vu',ph:'Tìm dịch vụ…',search:null,chips:['Tất cả','Di động','Cố định','Hỗ trợ']},
-    tuvan:{label:'Tư vấn',target:'tu-van',ph:'Tìm nội dung tư vấn…',search:'tuvanSearch',chips:['Tất cả','Khảo sát','Lắp đặt','Báo giá']}
+    tuvan:{label:'Lắp đặt',target:'tu-van',ph:'Tìm nội dung lắp đặt…',search:'tuvanSearch',chips:['Tất cả','Khảo sát','Lắp đặt','Báo giá']}
   };
   var ORDER=['sim','shop','internet','combo','dichvu','tuvan'];
   var chipState={sim:'Tất cả',shop:'Tất cả',internet:'Tất cả',combo:'Tất cả',dichvu:'Tất cả',tuvan:'Tất cả'};
